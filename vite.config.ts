@@ -5,7 +5,7 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
-    base:'/D-o-n-Vietlot'/,
+      base:'/D-o-n-Vietlot'/,
       plugins: [react(), tailwindcss()],
     resolve: {
       alias: {
